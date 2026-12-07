@@ -113,6 +113,12 @@ Then use the full path of `src\bin\Release\net10.0\haoyong-mcp.exe` as the comma
 
 Licensed under the [MIT License](LICENSE).
 
+## Glama
+
+[![haoyongapp/haoyong-mcp MCP server](https://glama.ai/mcp/servers/haoyongapp/haoyong-mcp/badges/score.svg)](https://glama.ai/mcp/servers/haoyongapp/haoyong-mcp)
+
+The server is [listed on Glama](https://glama.ai/mcp/servers/haoyongapp/haoyong-mcp), where you can browse its tools and see its quality score.
+
 ## More
 
 - [Setup page](https://video.haoyong.app/en/mcp/) · [Help center](https://video.haoyong.app/en/help/) · [Privacy policy](https://video.haoyong.app/en/privacy/)
