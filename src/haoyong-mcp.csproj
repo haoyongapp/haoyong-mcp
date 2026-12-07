@@ -1,0 +1,17 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <!-- haoyong-mcp.exe: what an AI assistant starts to control the running Haoyong Video.
+       It speaks MCP on its standard input and output and passes each tool call to the player
+       over the player's named pipe. The same program ships inside Haoyong Video for Windows. -->
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net10.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <AssemblyName>haoyong-mcp</AssemblyName>
+    <RootNamespace>HaoyongVideo.Mcp</RootNamespace>
+    <Product>Haoyong Video</Product>
+    <Version>1.2.2</Version>
+  </PropertyGroup>
+
+</Project>

@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.haoyongapp/haoyong-mcp",
+  "title": "Haoyong Video",
+  "description": "Control the Haoyong Video player on Windows: open, play, seek, subtitles and playlist. Local only.",
+  "version": "1.2.2",
+  "websiteUrl": "https://video.haoyong.app/en/mcp/",
+  "repository": { "url": "https://github.com/haoyongapp/haoyong-mcp", "source": "github" },
+  "packages": [
+    {
+      "registryType": "mcpb",
+      "identifier": "https://github.com/haoyongapp/haoyong-mcp/releases/download/v1.2.2/haoyong-video-1.2.2.mcpb",
+      "version": "1.2.2",
+      "fileSha256": "78d78126063c07ecc472740b47f06d46ba1c6eb813429967d546eecd0e816ada",
+      "transport": { "type": "stdio" }
+    }
+  ]
+}

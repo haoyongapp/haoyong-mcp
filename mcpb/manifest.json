@@ -1,0 +1,47 @@
+{
+  "manifest_version": "0.3",
+  "name": "haoyong-video",
+  "display_name": "Haoyong Video",
+  "version": "1.2.2",
+  "description": "Control the Haoyong Video player on Windows: open, play, seek, subtitles and playlist. Local only.",
+  "long_description": "Lets an AI assistant control the Haoyong Video player running on the same PC: see what is playing, open a file, folder or link, play, pause, seek, change volume and speed, choose subtitle and audio tracks, and manage the playlist.\n\nYou need Haoyong Video for Windows 1.2.2 or later (free in the Microsoft Store), with **Settings › General › AI apps › Let AI apps control the player** turned on. The player has to be running; this extension never starts it.\n\nThe extension and the player talk over a named pipe on your PC. No network port is opened and only your Windows account can connect. The assistant receives the text the tools return, such as titles and file paths. Videos in private folders are returned without name or path, and a stream is returned as its host name only.",
+  "author": { "name": "haoyong.app", "url": "https://video.haoyong.app/en/" },
+  "repository": { "type": "git", "url": "https://github.com/haoyongapp/haoyong-mcp" },
+  "homepage": "https://video.haoyong.app/en/mcp/",
+  "documentation": "https://video.haoyong.app/en/help/ai-assistants-mcp/",
+  "support": "https://github.com/haoyongapp/haoyong-mcp/issues",
+  "icon": "icon.png",
+  "license": "MIT",
+  "keywords": ["video", "player", "media", "windows", "subtitles", "playlist"],
+  "privacy_policies": ["https://video.haoyong.app/en/privacy/"],
+  "server": {
+    "type": "binary",
+    "entry_point": "server/haoyong-mcp.exe",
+    "mcp_config": {
+      "command": "${__dirname}/server/haoyong-mcp.exe",
+      "args": [],
+      "env": {}
+    }
+  },
+  "tools": [
+    { "name": "status", "description": "What is playing: title, position, duration, volume, speed, tracks, place in the playlist" },
+    { "name": "open", "description": "Open a file, a folder, or an http, https or rtsp link" },
+    { "name": "play", "description": "Resume playback" },
+    { "name": "pause", "description": "Pause playback" },
+    { "name": "seek", "description": "Jump to a position, or by a number of seconds" },
+    { "name": "set_volume", "description": "Set the volume (0 to 100) or mute" },
+    { "name": "set_speed", "description": "Set the playback speed (0.25 to 4)" },
+    { "name": "next", "description": "Play the next video" },
+    { "name": "previous", "description": "Play the previous video" },
+    { "name": "select_subtitle", "description": "Show a subtitle track, or turn subtitles off" },
+    { "name": "select_audio", "description": "Switch the audio track" },
+    { "name": "set_translation", "description": "Turn on-device AI translation of the subtitles on or off" },
+    { "name": "playlist", "description": "List the playlist" },
+    { "name": "playlist_add", "description": "Add files, folders or links to the playlist" },
+    { "name": "playlist_remove", "description": "Remove items from the playlist; files are not deleted" },
+    { "name": "playlist_clear", "description": "Empty the playlist; files are not deleted" },
+    { "name": "playlist_play", "description": "Play a playlist item" }
+  ],
+  "tools_generated": true,
+  "compatibility": { "platforms": ["win32"] }
+}
