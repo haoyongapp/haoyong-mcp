@@ -1,5 +1,8 @@
 # Haoyong Video MCP server
 
+[![haoyongapp/haoyong-mcp MCP server](https://glama.ai/mcp/servers/haoyongapp/haoyong-mcp/badges/score.svg)](https://glama.ai/mcp/servers/haoyongapp/haoyong-mcp)
+[![Listed on mcpservers.org](https://mcpservers.org/badge.svg)](https://mcpservers.org/servers/haoyongapp/haoyong-mcp)
+
 Control a video player with your AI assistant. [Haoyong Video](https://video.haoyong.app/en/) for
 Windows has a built-in [MCP](https://modelcontextprotocol.io) server, `haoyong-mcp`. An assistant
 on the same PC can open videos, play, pause, seek, change subtitles and manage the playlist in the
@@ -115,15 +118,11 @@ Licensed under the [MIT License](LICENSE).
 
 ## Glama
 
-[![haoyongapp/haoyong-mcp MCP server](https://glama.ai/mcp/servers/haoyongapp/haoyong-mcp/badges/score.svg)](https://glama.ai/mcp/servers/haoyongapp/haoyong-mcp)
-
 The server is [listed on Glama](https://glama.ai/mcp/servers/haoyongapp/haoyong-mcp), where you can browse its tools and see its quality score.
 
 ## More
 
 - [Setup page](https://video.haoyong.app/en/mcp/) · [Help center](https://video.haoyong.app/en/help/) · [Privacy policy](https://video.haoyong.app/en/privacy/)
 - Questions and problems: open an issue here, or write to support@haoyong.app
-
-[![Listed on mcpservers.org](https://mcpservers.org/badge.svg)](https://mcpservers.org/servers/haoyongapp/haoyong-mcp)
 
 [简体中文说明](https://video.haoyong.app/mcp/)
