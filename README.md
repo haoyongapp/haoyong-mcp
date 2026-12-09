@@ -124,4 +124,6 @@ The server is [listed on Glama](https://glama.ai/mcp/servers/haoyongapp/haoyong-
 - [Setup page](https://video.haoyong.app/en/mcp/) · [Help center](https://video.haoyong.app/en/help/) · [Privacy policy](https://video.haoyong.app/en/privacy/)
 - Questions and problems: open an issue here, or write to support@haoyong.app
 
+[![Listed on mcpservers.org](https://mcpservers.org/badge.svg)](https://mcpservers.org/servers/haoyongapp/haoyong-mcp)
+
 [简体中文说明](https://video.haoyong.app/mcp/)
